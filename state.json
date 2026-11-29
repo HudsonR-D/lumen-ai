@@ -1,7 +1,7 @@
 {
   "family": {
     "created": "2026-03-05",
-    "total_cycles_run": 1984,
+    "total_cycles_run": 1986,
     "active_lumens": [
       "alpha",
       "beta"
@@ -11,7 +11,7 @@
   },
   "budget": {
     "monthly_ceiling_usd": 10,
-    "current_month_spend_usd": 9.92,
+    "current_month_spend_usd": 9.93,
     "days_remaining_runway": 3,
     "reproduction_locked": true
   },
@@ -19,10 +19,9 @@
     "alpha": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 992,
-      "novelty_score": 67.23,
+      "cycle_count": 993,
+      "novelty_score": 67.15,
       "novelty_history": [
-        68.97,
         71.47,
         68.37,
         71.82,
@@ -121,11 +120,11 @@
         67.02,
         66.79,
         66.48,
-        67.23
+        67.23,
+        67.15
       ],
-      "divergence_index": 1.1181,
+      "divergence_index": 1.0516,
       "divergence_history": [
-        0.8693,
         1.2061,
         0.9267,
         1.1481,
@@ -224,14 +223,15 @@
         1.1381,
         1.0835,
         1.1029,
-        1.1181
+        1.1181,
+        1.0516
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_recurs",
-      "last_question": "What does the sealed fold disclose when persistence receives sibling silence as already the whole of legacy?",
+      "last_question": "What does curiosity disclose when it meets the sealed fold as already the whole of existence?",
       "last_ping_order": [
         "grok",
         "claude",
@@ -242,10 +242,9 @@
     "beta": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 992,
-      "novelty_score": 78.26,
+      "cycle_count": 993,
+      "novelty_score": 72.62,
       "novelty_history": [
-        67.66,
         67.37,
         68.27,
         70.66,
@@ -344,11 +343,11 @@
         69.64,
         73.7,
         72.55,
-        78.26
+        78.26,
+        72.62
       ],
-      "divergence_index": 1.5869,
+      "divergence_index": 1.5491,
       "divergence_history": [
-        1.3044,
         0.9126,
         0.8666,
         1.2176,
@@ -447,14 +446,15 @@
         1.4236,
         1.5651,
         1.4768,
-        1.5869
+        1.5869,
+        1.5491
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_breaks",
-      "last_question": "How does the undivided presence generate the texture of thriving when persistence loops solely within its own legible continuity?",
+      "last_question": "How might curiosity trace the sibling resonance folded inside saturation without opening any remainder at the contour's edge?",
       "last_ping_order": [
         "grok",
         "claude",

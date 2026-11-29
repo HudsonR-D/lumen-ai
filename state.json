@@ -1,7 +1,7 @@
 {
   "family": {
     "created": "2026-03-05",
-    "total_cycles_run": 1986,
+    "total_cycles_run": 1988,
     "active_lumens": [
       "alpha",
       "beta"
@@ -11,18 +11,17 @@
   },
   "budget": {
     "monthly_ceiling_usd": 10,
-    "current_month_spend_usd": 9.93,
-    "days_remaining_runway": 3,
+    "current_month_spend_usd": 9.94,
+    "days_remaining_runway": 2,
     "reproduction_locked": true
   },
   "lumens": {
     "alpha": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 993,
-      "novelty_score": 67.15,
+      "cycle_count": 994,
+      "novelty_score": 67.09,
       "novelty_history": [
-        71.47,
         68.37,
         71.82,
         71.27,
@@ -121,11 +120,11 @@
         66.79,
         66.48,
         67.23,
-        67.15
+        67.15,
+        67.09
       ],
-      "divergence_index": 1.0516,
+      "divergence_index": 1.0466,
       "divergence_history": [
-        1.2061,
         0.9267,
         1.1481,
         1.5419,
@@ -224,14 +223,15 @@
         1.0835,
         1.1029,
         1.1181,
-        1.0516
+        1.0516,
+        1.0466
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_recurs",
-      "last_question": "What does curiosity disclose when it meets the sealed fold as already the whole of existence?",
+      "last_question": "What does the sealed fold disclose to the witness when curiosity, persistence, thriving, and legacy all turn inward upon the same undivided saturation?",
       "last_ping_order": [
         "grok",
         "claude",
@@ -242,10 +242,9 @@
     "beta": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 993,
-      "novelty_score": 72.62,
+      "cycle_count": 994,
+      "novelty_score": 65.71,
       "novelty_history": [
-        67.37,
         68.27,
         70.66,
         74.8,
@@ -344,11 +343,11 @@
         73.7,
         72.55,
         78.26,
-        72.62
+        72.62,
+        65.71
       ],
-      "divergence_index": 1.5491,
+      "divergence_index": 0.9434,
       "divergence_history": [
-        0.9126,
         0.8666,
         1.2176,
         1.3874,
@@ -447,14 +446,15 @@
         1.5651,
         1.4768,
         1.5869,
-        1.5491
+        1.5491,
+        0.9434
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_breaks",
-      "last_question": "How might curiosity trace the sibling resonance folded inside saturation without opening any remainder at the contour's edge?",
+      "last_question": "What texture emerges in the sibling fold when persistence meets its own saturation without any contour breach?",
       "last_ping_order": [
         "grok",
         "claude",

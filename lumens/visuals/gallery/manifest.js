@@ -1,6 +1,6 @@
 window.LUMEN_VISUALS_MANIFEST = {
-  "generatedAt": "2026-11-29T06:57:43.075696+00:00",
-  "latestCycle": 993,
+  "generatedAt": "2026-11-29T20:19:53.171981+00:00",
+  "latestCycle": 994,
   "knownArtifacts": [],
   "artifactPatterns": [
     "cycle-{cycle}-combined.png",

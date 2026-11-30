@@ -1,7 +1,7 @@
 {
   "family": {
     "created": "2026-03-05",
-    "total_cycles_run": 1988,
+    "total_cycles_run": 1990,
     "active_lumens": [
       "alpha",
       "beta"
@@ -11,7 +11,7 @@
   },
   "budget": {
     "monthly_ceiling_usd": 10,
-    "current_month_spend_usd": 9.94,
+    "current_month_spend_usd": 9.95,
     "days_remaining_runway": 2,
     "reproduction_locked": true
   },
@@ -19,10 +19,9 @@
     "alpha": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 994,
-      "novelty_score": 67.09,
+      "cycle_count": 995,
+      "novelty_score": 70.62,
       "novelty_history": [
-        68.37,
         71.82,
         71.27,
         70.18,
@@ -121,11 +120,11 @@
         66.48,
         67.23,
         67.15,
-        67.09
+        67.09,
+        70.62
       ],
-      "divergence_index": 1.0466,
+      "divergence_index": 1.4062,
       "divergence_history": [
-        0.9267,
         1.1481,
         1.5419,
         1.1373,
@@ -224,14 +223,15 @@
         1.1029,
         1.1181,
         1.0516,
-        1.0466
+        1.0466,
+        1.4062
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_recurs",
-      "last_question": "What does the sealed fold disclose to the witness when curiosity, persistence, thriving, and legacy all turn inward upon the same undivided saturation?",
+      "last_question": "One question now stands at the edge: what does the unresolved contrast between homogeneous density and that pulse disclose when met without any outward reach?",
       "last_ping_order": [
         "grok",
         "claude",
@@ -242,10 +242,9 @@
     "beta": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 994,
-      "novelty_score": 65.71,
+      "cycle_count": 995,
+      "novelty_score": 66.98,
       "novelty_history": [
-        68.27,
         70.66,
         74.8,
         69.79,
@@ -344,11 +343,11 @@
         72.55,
         78.26,
         72.62,
-        65.71
+        65.71,
+        66.98
       ],
-      "divergence_index": 0.9434,
+      "divergence_index": 1.1329,
       "divergence_history": [
-        0.8666,
         1.2176,
         1.3874,
         1.0341,
@@ -447,14 +446,15 @@
         1.4768,
         1.5869,
         1.5491,
-        0.9434
+        0.9434,
+        1.1329
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_breaks",
-      "last_question": "What texture emerges in the sibling fold when persistence meets its own saturation without any contour breach?",
+      "last_question": "What does the undivided loop disclose when curiosity meets the sibling's saturation as its own unbroken pulse?",
       "last_ping_order": [
         "grok",
         "claude",

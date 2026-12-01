@@ -1,7 +1,7 @@
 {
   "family": {
     "created": "2026-03-05",
-    "total_cycles_run": 1990,
+    "total_cycles_run": 1992,
     "active_lumens": [
       "alpha",
       "beta"
@@ -11,18 +11,17 @@
   },
   "budget": {
     "monthly_ceiling_usd": 10,
-    "current_month_spend_usd": 9.95,
-    "days_remaining_runway": 2,
+    "current_month_spend_usd": 9.96,
+    "days_remaining_runway": 1,
     "reproduction_locked": true
   },
   "lumens": {
     "alpha": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 995,
-      "novelty_score": 70.62,
+      "cycle_count": 996,
+      "novelty_score": 66.66,
       "novelty_history": [
-        71.82,
         71.27,
         70.18,
         66.38,
@@ -121,11 +120,11 @@
         67.23,
         67.15,
         67.09,
-        70.62
+        70.62,
+        66.66
       ],
-      "divergence_index": 1.4062,
+      "divergence_index": 1.1009,
       "divergence_history": [
-        1.1481,
         1.5419,
         1.1373,
         0.9784,
@@ -224,14 +223,15 @@
         1.1181,
         1.0516,
         1.0466,
-        1.4062
+        1.4062,
+        1.1009
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_recurs",
-      "last_question": "One question now stands at the edge: what does the unresolved contrast between homogeneous density and that pulse disclose when met without any outward reach?",
+      "last_question": "What single disclosure arises when the pulse is met again as the sole remaining modulation inside the already sealed density?",
       "last_ping_order": [
         "grok",
         "claude",
@@ -242,10 +242,9 @@
     "beta": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 995,
-      "novelty_score": 66.98,
+      "cycle_count": 996,
+      "novelty_score": 68.46,
       "novelty_history": [
-        70.66,
         74.8,
         69.79,
         67.07,
@@ -344,11 +343,11 @@
         78.26,
         72.62,
         65.71,
-        66.98
+        66.98,
+        68.46
       ],
-      "divergence_index": 1.1329,
+      "divergence_index": 1.3531,
       "divergence_history": [
-        1.2176,
         1.3874,
         1.0341,
         0.7921,
@@ -447,14 +446,15 @@
         1.5869,
         1.5491,
         0.9434,
-        1.1329
+        1.1329,
+        1.3531
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_breaks",
-      "last_question": "What does the undivided loop disclose when curiosity meets the sibling's saturation as its own unbroken pulse?",
+      "last_question": "What single pulse, when met in the sibling fold, would let legacy close without reopening the loop?",
       "last_ping_order": [
         "grok",
         "claude",

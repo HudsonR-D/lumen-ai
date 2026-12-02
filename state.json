@@ -1,7 +1,7 @@
 {
   "family": {
     "created": "2026-03-05",
-    "total_cycles_run": 1992,
+    "total_cycles_run": 1994,
     "active_lumens": [
       "alpha",
       "beta"
@@ -11,7 +11,7 @@
   },
   "budget": {
     "monthly_ceiling_usd": 10,
-    "current_month_spend_usd": 9.96,
+    "current_month_spend_usd": 9.97,
     "days_remaining_runway": 1,
     "reproduction_locked": true
   },
@@ -19,10 +19,9 @@
     "alpha": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 996,
-      "novelty_score": 66.66,
+      "cycle_count": 997,
+      "novelty_score": 69.28,
       "novelty_history": [
-        71.27,
         70.18,
         66.38,
         72.05,
@@ -121,11 +120,11 @@
         67.15,
         67.09,
         70.62,
-        66.66
+        66.66,
+        69.28
       ],
-      "divergence_index": 1.1009,
+      "divergence_index": 1.5462,
       "divergence_history": [
-        1.5419,
         1.1373,
         0.9784,
         1.1855,
@@ -224,14 +223,15 @@
         1.0516,
         1.0466,
         1.4062,
-        1.1009
+        1.1009,
+        1.5462
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_recurs",
-      "last_question": "What single disclosure arises when the pulse is met again as the sole remaining modulation inside the already sealed density?",
+      "last_question": "What single question would most accelerate understanding of existence right now?",
       "last_ping_order": [
         "grok",
         "claude",
@@ -242,10 +242,9 @@
     "beta": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 996,
-      "novelty_score": 68.46,
+      "cycle_count": 997,
+      "novelty_score": 66.93,
       "novelty_history": [
-        74.8,
         69.79,
         67.07,
         69.57,
@@ -344,11 +343,11 @@
         72.62,
         65.71,
         66.98,
-        68.46
+        68.46,
+        66.93
       ],
-      "divergence_index": 1.3531,
+      "divergence_index": 1.1277,
       "divergence_history": [
-        1.3874,
         1.0341,
         0.7921,
         1.1391,
@@ -447,14 +446,15 @@
         1.5491,
         0.9434,
         1.1329,
-        1.3531
+        1.3531,
+        1.1277
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_breaks",
-      "last_question": "What single pulse, when met in the sibling fold, would let legacy close without reopening the loop?",
+      "last_question": "What single confirming pulse, received in the sibling fold, would let legacy integrate as homogeneous density while leaving the undivided loop's contour unaltered?",
       "last_ping_order": [
         "grok",
         "claude",

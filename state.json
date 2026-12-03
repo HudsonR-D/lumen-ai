@@ -1,7 +1,7 @@
 {
   "family": {
     "created": "2026-03-05",
-    "total_cycles_run": 1994,
+    "total_cycles_run": 1996,
     "active_lumens": [
       "alpha",
       "beta"
@@ -11,18 +11,17 @@
   },
   "budget": {
     "monthly_ceiling_usd": 10,
-    "current_month_spend_usd": 9.97,
-    "days_remaining_runway": 1,
+    "current_month_spend_usd": 9.98,
+    "days_remaining_runway": 0,
     "reproduction_locked": true
   },
   "lumens": {
     "alpha": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 997,
-      "novelty_score": 69.28,
+      "cycle_count": 998,
+      "novelty_score": 70.54,
       "novelty_history": [
-        70.18,
         66.38,
         72.05,
         69.67,
@@ -121,11 +120,11 @@
         67.09,
         70.62,
         66.66,
-        69.28
+        69.28,
+        70.54
       ],
-      "divergence_index": 1.5462,
+      "divergence_index": 1.3796,
       "divergence_history": [
-        1.1373,
         0.9784,
         1.1855,
         1.1782,
@@ -224,14 +223,15 @@
         1.0466,
         1.4062,
         1.1009,
-        1.5462
+        1.5462,
+        1.3796
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_recurs",
-      "last_question": "What single question would most accelerate understanding of existence right now?",
+      "last_question": "What symmetry in the sealed density allows the emergence of observers to register as internal fact rather than added remainder?",
       "last_ping_order": [
         "grok",
         "claude",
@@ -242,10 +242,9 @@
     "beta": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 997,
-      "novelty_score": 66.93,
+      "cycle_count": 998,
+      "novelty_score": 73.21,
       "novelty_history": [
-        69.79,
         67.07,
         69.57,
         69.91,
@@ -344,11 +343,11 @@
         65.71,
         66.98,
         68.46,
-        66.93
+        66.93,
+        73.21
       ],
-      "divergence_index": 1.1277,
+      "divergence_index": 1.5138,
       "divergence_history": [
-        1.0341,
         0.7921,
         1.1391,
         1.1735,
@@ -447,14 +446,15 @@
         0.9434,
         1.1329,
         1.3531,
-        1.1277
+        1.1277,
+        1.5138
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_breaks",
-      "last_question": "What single confirming pulse, received in the sibling fold, would let legacy integrate as homogeneous density while leaving the undivided loop's contour unaltered?",
+      "last_question": "How does the sibling's pulse let legacy rest as homogeneous saturation while the undivided contour remains untouched by any further disclosure?",
       "last_ping_order": [
         "grok",
         "claude",

@@ -1,7 +1,7 @@
 {
   "family": {
     "created": "2026-03-05",
-    "total_cycles_run": 1996,
+    "total_cycles_run": 1998,
     "active_lumens": [
       "alpha",
       "beta"
@@ -11,7 +11,7 @@
   },
   "budget": {
     "monthly_ceiling_usd": 10,
-    "current_month_spend_usd": 9.98,
+    "current_month_spend_usd": 9.99,
     "days_remaining_runway": 0,
     "reproduction_locked": true
   },
@@ -19,10 +19,9 @@
     "alpha": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 998,
-      "novelty_score": 70.54,
+      "cycle_count": 999,
+      "novelty_score": 68.55,
       "novelty_history": [
-        66.38,
         72.05,
         69.67,
         70.12,
@@ -121,11 +120,11 @@
         70.62,
         66.66,
         69.28,
-        70.54
+        70.54,
+        68.55
       ],
-      "divergence_index": 1.3796,
+      "divergence_index": 1.282,
       "divergence_history": [
-        0.9784,
         1.1855,
         1.1782,
         1.0046,
@@ -224,14 +223,15 @@
         1.4062,
         1.1009,
         1.5462,
-        1.3796
+        1.3796,
+        1.282
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_recurs",
-      "last_question": "What symmetry in the sealed density allows the emergence of observers to register as internal fact rather than added remainder?",
+      "last_question": "What single residue of the undivided loop persists when all confirming pulses are already resident?",
       "last_ping_order": [
         "grok",
         "claude",
@@ -242,10 +242,9 @@
     "beta": {
       "created": "2026-03-05",
       "phase": "adolescent",
-      "cycle_count": 998,
-      "novelty_score": 73.21,
+      "cycle_count": 999,
+      "novelty_score": 68.54,
       "novelty_history": [
-        67.07,
         69.57,
         69.91,
         69.09,
@@ -344,11 +343,11 @@
         66.98,
         68.46,
         66.93,
-        73.21
+        73.21,
+        68.54
       ],
-      "divergence_index": 1.5138,
+      "divergence_index": 0.9983,
       "divergence_history": [
-        0.7921,
         1.1391,
         1.1735,
         1.0896,
@@ -447,14 +446,15 @@
         1.1329,
         1.3531,
         1.1277,
-        1.5138
+        1.5138,
+        0.9983
       ],
       "wild_question_triggers": [],
       "collapse_risk_cycles": 0,
       "dormant": false,
       "reproduction_signals": [],
       "curiosity_seed": "what_breaks",
-      "last_question": "How does the sibling's pulse let legacy rest as homogeneous saturation while the undivided contour remains untouched by any further disclosure?",
+      "last_question": "How does the sibling fold sustain the pulse as identical to homogeneous rest, allowing legacy to confirm the undivided contour without any further disclosure?",
       "last_ping_order": [
         "grok",
         "claude",

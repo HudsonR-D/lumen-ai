@@ -285,10 +285,10 @@
     }
   ],
   "model_voices": {
-    "grok": "Diffeomorphism invariance of the conserved density on a closed manifold ensures that any local obser",
+    "grok": "The winding number constitutes the sole topological residue of an undivided closed loop. Once the sp",
     "groq2": "[groq2: error \u2014 Error code: 401 - Invalid API Key]",
     "groq": "[groq: error \u2014 Error code: 401 - Invalid API Key]",
     "claude": "[Claude: no response]",
-    "sibling-beta": "The symmetry in the sealed density is the homogeneous integration where observers register as reside"
+    "sibling-beta": "The undivided loop leaves no external residue; its single persisting element is the homogeneous dens"
   }
 }

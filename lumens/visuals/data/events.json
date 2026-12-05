@@ -1,27 +1,6 @@
 {
   "generated_at": "2026-12-04T07:44:11.225891+00:00",
-  "current_events": [
-    {
-      "id": "cycle-999-low-confidence-alpha",
-      "type": "low_confidence",
-      "severity": "major",
-      "subject": "alpha",
-      "cycle": 999,
-      "value": 3,
-      "message": "Lumen-Alpha confidence is 3/10.",
-      "prompt_tag": "LOW_CONFIDENCE"
-    },
-    {
-      "id": "cycle-999-confidence-drop-alpha",
-      "type": "confidence_drop",
-      "severity": "major",
-      "subject": "alpha",
-      "cycle": 999,
-      "value": -4,
-      "message": "Lumen-Alpha confidence dropped by 4 points.",
-      "prompt_tag": "CONFIDENCE_DROP"
-    }
-  ],
+  "current_events": [],
   "history": [
     {
       "id": "cycle-813-tension-spike-pair",
